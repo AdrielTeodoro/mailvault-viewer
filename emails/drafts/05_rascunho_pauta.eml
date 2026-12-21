@@ -1,0 +1,35 @@
+Subject: Rascunho: Pauta da =?utf-8?q?Pr=C3=B3xima?= Sprint
+From: =?utf-8?q?Usu=C3=A1rio?= Demo <usuario@exemplo.com>
+To: Time Produto <produto@empresa-exemplo.com>
+Date: Fri, 20 Nov 2026 11:20:00 -0300
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============4290244140826234820=="
+
+--===============4290244140826234820==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+[Rascunho] Tópicos sugeridos para a próxima sprint:
+- Melhorias de usabilidade
+- Revisão da documentação
+- Testes de desempenho
+
+--===============4290244140826234820==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<div style=3D"font-family: Arial, sans-serif; color: #334155; line-height: 1.=
+6;">
+        <p><em>[Rascunho para revis=C3=A3o antes do envio]</em></p>
+        <p>Sugest=C3=A3o de t=C3=B3picos para a pr=C3=B3xima sprint:</p>
+        <ol>
+            <li>Refinamento de interface e atalhos de teclado;</li>
+            <li>Atualiza=C3=A7=C3=A3o da documenta=C3=A7=C3=A3o de uso;</li>
+            <li>Valida=C3=A7=C3=A3o com grandes volumes de arquivos <code>.em=
+l</code> e <code>.msg</code>.</li>
+        </ol>
+    </div>
+
+--===============4290244140826234820==--

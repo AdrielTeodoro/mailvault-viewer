@@ -1,0 +1,73 @@
+Subject: Bem-vindo ao MailVault Viewer - Guia =?utf-8?q?R=C3=A1pido?=
+From: Equipe MailVault <contato@exemplo.com>
+To: =?utf-8?q?Usu=C3=A1rio?= Demo <usuario@exemplo.com>
+Date: Mon, 16 Nov 2026 09:30:00 -0300
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============1840202067176420803=="
+
+--===============1840202067176420803==
+Content-Type: multipart/alternative;
+ boundary="===============1792609722057962683=="
+
+--===============1792609722057962683==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Bem-vindo ao MailVault Viewer!
+
+Este =C3=A9 um e-mail de demonstra=C3=A7=C3=A3o armazenado localmente em form=
+ato .eml.
+Use o bot=C3=A3o 'Selecionar Pasta no Windows' para abrir seus backups de e-m=
+ail (.eml e .msg).
+
+--===============1792609722057962683==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<div style=3D"font-family: Arial, sans-serif; color: #1e293b; max-width: 640p=
+x; margin: 0 auto; border: 1px solid #e2e8f0; border-radius: 8px; overflow: h=
+idden;">
+        <div style=3D"background: linear-gradient(135deg, #1d4ed8, #0284c7); =
+padding: 24px; color: white;">
+            <h2 style=3D"margin: 0; font-size: 20px;">MailVault Viewer</h2>
+            <p style=3D"margin: 6px 0 0 0; opacity: 0.9; font-size: 13px;">Le=
+itor e Indexador Offline de E-mails (.eml e .msg)</p>
+        </div>
+        <div style=3D"padding: 24px; line-height: 1.6;">
+            <p>Ol=C3=A1,</p>
+            <p>Esta =C3=A9 uma mensagem de exemplo para demonstrar a renderiz=
+a=C3=A7=C3=A3o HTML isolada, o painel de anexos e a navega=C3=A7=C3=A3o por s=
+ubpastas do <strong>MailVault Viewer</strong>.</p>
+            <div style=3D"background-color: #eff6ff; border-left: 4px solid #=
+2563eb; padding: 14px; margin: 18px 0; border-radius: 4px;">
+                <h4 style=3D"margin: 0 0 8px 0; color: #1e40af;">Recursos dis=
+pon=C3=ADveis:</h4>
+                <ul style=3D"margin: 0; padding-left: 20px; font-size: 14px;">
+                    <li>Busca instant=C3=A2nea por assunto, remetente ou cont=
+e=C3=BAdo (atalho <code>/</code> ou <code>Ctrl+K</code>).</li>
+                    <li>Filtros avan=C3=A7ados por data, hora, ano e anexos.<=
+/li>
+                    <li>Altern=C3=A2ncia entre visualiza=C3=A7=C3=A3o <strong=
+>HTML</strong> e <strong>Texto Puro</strong>.</li>
+                </ul>
+            </div>
+            <p style=3D"font-size: 13px; color: #64748b;">Atenciosamente,<br>=
+<strong>Equipe MailVault</strong></p>
+        </div>
+    </div>
+
+--===============1792609722057962683==--
+
+--===============1840202067176420803==
+Content-Type: text/plain
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="Guia_Rapido_MailVault.txt"
+MIME-Version: 1.0
+
+R3VpYSBSw6FwaWRvIC0gTWFpbFZhdWx0IFZpZXdlcgoKMS4gU2VsZWNpb25lIHVtYSBwYXN0YSBs
+b2NhbCBjb20gYXJxdWl2b3MgLmVtbCBvdSAubXNnLgoyLiBVdGlsaXplIGEgYmFycmEgZGUgYnVz
+Y2EgZSBmaWx0cm9zIHBhcmEgbG9jYWxpemFyIG1lbnNhZ2Vucy4KMy4gQmFpeGUgYW5leG9zIG91
+IG8gYXJxdWl2byBvcmlnaW5hbCBjb20gdW0gY2xpcXVlLgo=
+
+--===============1840202067176420803==--

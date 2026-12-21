@@ -1,0 +1,42 @@
+Subject: Convite: =?utf-8?q?Reuni=C3=A3o?= de Alinhamento Semanal
+From: =?utf-8?q?Gest=C3=A3o?= de Projetos <projetos@empresa-exemplo.com>
+To: =?utf-8?q?Usu=C3=A1rio?= Demo <usuario@exemplo.com>
+Date: Wed, 18 Nov 2026 10:00:00 -0300
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============0021545282530843482=="
+
+--===============0021545282530843482==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Convite para Reunião de Alinhamento Semanal
+
+Data: Sexta-feira às 10:00
+Local: Sala Virtual
+Pauta: Revisão das entregas da semana.
+
+--===============0021545282530843482==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<div style=3D"font-family: Arial, sans-serif; color: #1e293b; line-height: 1.=
+6;">
+        <h3 style=3D"color: #0f172a;">Convite para Reuni=C3=A3o de Alinhament=
+o</h3>
+        <p>Ol=C3=A1,</p>
+        <p>Convidamos voc=C3=AA para nossa reuni=C3=A3o semanal de acompanham=
+ento das entregas do projeto.</p>
+        <ul style=3D"background: #f8fafc; padding: 14px 28px; border-radius: =
+6px; border: 1px solid #e2e8f0;">
+            <li><strong>Data e Hor=C3=A1rio:</strong> Sexta-feira, 10:00</li>
+            <li><strong>Local:</strong> Sala Virtual de Confer=C3=AAncias</li>
+            <li><strong>Pauta:</strong> Revis=C3=A3o de backlog e pr=C3=B3xim=
+os marcos</li>
+        </ul>
+        <p style=3D"font-size: 13px; color: #64748b;">Coordena=C3=A7=C3=A3o d=
+e Projetos =E2=80=A2 Empresa Exemplo</p>
+    </div>
+
+--===============0021545282530843482==--

@@ -1,0 +1,68 @@
+Subject: =?utf-8?q?Relat=C3=B3rio?= Mensal de Indicadores - Exemplo
+From:
+ =?utf-8?q?Relat=C3=B3rios_Autom=C3=A1ticos?= <relatorios@empresa-exemplo.com>
+To: Equipe =?utf-8?q?Opera=C3=A7=C3=B5es?= <equipe@empresa-exemplo.com>
+Date: Tue, 17 Nov 2026 14:15:00 -0300
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============1963072786773015468=="
+
+--===============1963072786773015468==
+Content-Type: multipart/alternative;
+ boundary="===============2586946142312606592=="
+
+--===============2586946142312606592==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Relatório Mensal de Indicadores
+
+Segue em anexo o resumo consolidado dos indicadores do período.
+Total de arquivos processados: 1.240 | Disponibilidade: 99,8%.
+
+--===============2586946142312606592==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<div style=3D"font-family: Arial, sans-serif; color: #1e293b; line-height: 1.=
+6;">
+        <h3 style=3D"color: #0369a1; border-bottom: 2px solid #0284c7; paddin=
+g-bottom: 8px;">Relat=C3=B3rio Mensal de Indicadores</h3>
+        <p>Prezada equipe,</p>
+        <p>Encaminhamos os dados consolidados do =C3=BAltimo ciclo de acompan=
+hamento:</p>
+        <table style=3D"width: 100%; border-collapse: collapse; margin: 16px =
+0; background: #f8fafc; border: 1px solid #e2e8f0;">
+            <tr>
+                <td style=3D"padding: 10px; font-weight: bold; border-bottom:=
+ 1px solid #e2e8f0;">M=C3=A9trica</td>
+                <td style=3D"padding: 10px; font-weight: bold; border-bottom:=
+ 1px solid #e2e8f0;">Resultado</td>
+            </tr>
+            <tr>
+                <td style=3D"padding: 10px; border-bottom: 1px solid #e2e8f0;=
+">Mensagens Arquivadas</td>
+                <td style=3D"padding: 10px; border-bottom: 1px solid #e2e8f0;=
+">1.240 arquivos</td>
+            </tr>
+            <tr>
+                <td style=3D"padding: 10px;">Integridade do Backup</td>
+                <td style=3D"padding: 10px; color: #15803d; font-weight: bold=
+;">100% Verificado</td>
+            </tr>
+        </table>
+        <p style=3D"font-size: 12px; color: #64748b;">Mensagem autom=C3=A1tic=
+a de demonstra=C3=A7=C3=A3o =E2=80=A2 Ambiente Exemplo</p>
+    </div>
+
+--===============2586946142312606592==--
+
+--===============1963072786773015468==
+Content-Type: text/csv
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="Resumo_Indicadores_Exemplo.csv"
+MIME-Version: 1.0
+
+bWV0cmljYSx2YWxvcgptZW5zYWdlbnNfYXJxdWl2YWRhcywxMjQwCmludGVncmlkYWRlLDEwMCUK
+
+--===============1963072786773015468==--
